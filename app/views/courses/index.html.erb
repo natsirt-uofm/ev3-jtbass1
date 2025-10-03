@@ -1,0 +1,19 @@
+<h1>Course List</h1>
+<table>
+     <thead>
+          <tr>
+               <th>Name</th>
+               <th>Code</th>
+               <th></th>
+          </tr>
+     </thead>
+     <tbody>
+          <% @courses.each do |course|%>
+          <tr>
+               <td><%= course.name %></td>
+               <td><%= course.code %></td>
+               <td><%= link_to 'Show', course_path(course) %></td>
+          </tr>
+          <%end%>
+     </tbody>
+</table>
